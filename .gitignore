@@ -9,7 +9,6 @@
 fullchain.cert
 privkey.key
 /.letsencrypt
-
 .env.backup
 .phpunit.result.cache
 Homestead.json
@@ -27,7 +26,6 @@ nodes/geth/bin/nohup.out
 nohup.out
 worker.log
 /.idea
-/.vscode
 cloudflared.exe
 _update.patch
 
@@ -37,3 +35,4 @@ _update.patch
 @admin/node_modules
 @web/node_modules
 @sport/node_modules
+config.bat
